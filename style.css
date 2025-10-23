@@ -1,0 +1,92 @@
+body {
+    font-family: 'Georgia'; 
+    background-image: url(background.jpg);
+    background-size: cover;
+    text-align: center;
+}
+
+h1 {
+    color: #3F3F7A;
+}
+
+h2 {
+    color: #BF407D;
+}
+
+header {
+    padding: 25px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 10px 20px;
+}
+
+nav a {
+    color: #191970;
+    font-weight: bold;
+}
+
+.profilSection {
+    width: 60%;
+    margin: 40px auto;
+    border: 1px solid #DF9EC1;
+    border-radius: 10px;
+    background-color: #F7E6EE;
+    padding: 20px;
+    text-align: left;
+}
+
+.profilSection h2 {
+    color: #5B6EA4;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profilSection img {
+    width: 30%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+.profilSection p {
+    display: inline-block;
+    width: 65%;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.pengalamanSaya, .prestasiSaya, .kemampuanSaya {
+    width: 70%;
+    margin: 40px auto;
+    text-align: left;
+}
+
+ul li {
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #DBDCF0;
+    color: #C85B8C;
+    padding: 30px;
+    text-align: left;
+}
+
+footer a {
+    color: #625DA2;
+}
+
+.kontakSaya {
+    width: 70%;
+    margin: 0 auto;
+}
